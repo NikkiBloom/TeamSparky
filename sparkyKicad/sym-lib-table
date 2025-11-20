@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "SparkyLibrary")(type "KiCad")(uri "${KIPRJMOD}/SparkyLibrary.kicad_sym")(options "")(descr ""))
+)
